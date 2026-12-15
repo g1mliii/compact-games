@@ -44,7 +44,7 @@ version = "1"
 version = "1.10"
 
 [dependencies.walkdir]
-version = "2"
+version = "3"
 
 [dependencies.notify]
 version = "9"
